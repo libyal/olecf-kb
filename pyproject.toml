@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "olecfrc"
-version = "20261213"
+version = "20261231"
 description = "Object Linking and Embedding (OLE) Compound File resources (olecfrc)"
 maintainers = [
     { name = "Joachim Metz", email = "joachim.metz@gmail.com" },
